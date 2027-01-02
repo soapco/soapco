@@ -1,1 +1,11 @@
-<img width="498" height="498" alt="08E7AF3E-C7D9-446D-982A-8C792FB1D97D" src="https://github.com/user-attachments/assets/cc50c76d-2607-4685-a44e-ef34b39119fb" />
+<td align="center">
+<div align ="center">
+
+ $\color{#AAAAAA}\text{　　 calvin　　𓏼　　cal　　　　}$ 
+
+$\color{#8E8E8E}\text{　𝙝𝙚 　/ 　　𝙝𝙞𝙢　　𓏼　　　𝙢𝙖𝙡𝙚}$
+
+$\color{#696969}\text{　swedish　　𓏼　　　𝙚𝙭𝙩𝙧𝙖𝙫𝙚𝙧𝙩𝙚𝙙}$
+
+ </td>
+</table>
